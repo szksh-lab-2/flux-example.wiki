@@ -55,3 +55,16 @@ emitすることでコンポーネントが登録したイベントリスナが�
 * getterの提供
 * イベントリスナの登録メソッドの提供
 * イベントのemitメソッドの提供
+
+## ディレクトリ構成
+
+https://github.com/facebook/flux/tree/master/examples/flux-todomvc/js
+
+```
+actions/
+components/
+constants/
+dispatcher/
+stores/
+app.js
+```
